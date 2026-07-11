@@ -44,7 +44,7 @@ Identical to a standard setup:
    | Custom UDP | UDP | 51820 | 0.0.0.0/0 |
    | SSH | TCP | 22 | My IP |
 
-   > Tip: some Russian carriers shape all UDP except destination port 443 (assuming it's QUIC). If your first attempt struggles, you can re-run setup with `WG_PORT=443` and open UDP 443 instead — see Step 5.
+   > Tip: some carriers shape all UDP except destination port 443 (assuming it's QUIC). If your first attempt struggles, you can re-run setup with `WG_PORT=443` and open UDP 443 instead — see Step 5.
 7. Storage 8 GB gp3 → **Launch**
 
 ## Step 2 — Attach a fixed IP
@@ -78,7 +78,7 @@ Connect, then check `https://ifconfig.me` → your Elastic IP. Since browsing wa
 
 Remove a device: `sudo bash scripts/remove-client.sh phone`
 
-## Step 5 — If it still gets blocked (Russian mobile carrier escalation)
+## Step 5 — If it still gets blocked (mobile carrier escalation)
 
 Enforcement varies by carrier and month. In rough order of effort:
 
