@@ -57,7 +57,7 @@ Identical to a standard setup:
 ```bash
 ssh -i awg-vpn-key.pem ubuntu@VPN_IP
 
-git clone https://github.com/YOUR_USERNAME/aws-amneziawg-vpn.git
+git clone https://github.com/erameh6/aws-amneziawg-vpn.git
 cd aws-amneziawg-vpn
 sudo bash scripts/setup-server.sh
 ```
