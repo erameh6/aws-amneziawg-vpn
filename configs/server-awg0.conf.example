@@ -1,0 +1,21 @@
+# Example generated server config (real one: /etc/amnezia/amneziawg/awg0.conf)
+[Interface]
+Address = 10.66.66.1/24
+ListenPort = 51820
+PrivateKey = <SERVER_PRIVATE_KEY>
+Jc = 7
+Jmin = 8
+Jmax = 80
+S1 = 63
+S2 = 127
+H1 = 1074395638
+H2 = 226201195
+H3 = 1863402045
+H4 = 419905206
+PostUp = iptables -t nat -A POSTROUTING -o ens5 -j MASQUERADE; iptables -A FORWARD -i %i -j ACCEPT; iptables -A FORWARD -o %i -j ACCEPT
+PostDown = iptables -t nat -D POSTROUTING -o ens5 -j MASQUERADE; iptables -D FORWARD -i %i -j ACCEPT; iptables -D FORWARD -o %i -j ACCEPT
+
+[Peer]
+# client: phone
+PublicKey = <CLIENT_PUBLIC_KEY>
+AllowedIPs = 10.66.66.2/32

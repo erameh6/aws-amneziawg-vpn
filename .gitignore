@@ -1,0 +1,6 @@
+*.key
+*.pem
+clients/
+awg0.conf
+obfuscation.env
+!configs/*.example
